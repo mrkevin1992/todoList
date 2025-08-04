@@ -1,7 +1,8 @@
 print("Welcome to the Todo List Application!");
 
 tasks = []; 
-
+# This is a simple todo list application that allows you to add, view, and delete tasks.
+# It uses a list to store tasks and provides a simple text-based menu for interaction.  
 def mainMenu():
     options=["1) add tasks","2) view tasks","3) delete task","4) exit"];
 
@@ -26,6 +27,11 @@ def mainMenu():
         print("Invalid option. Please try again.");
         mainMenu();
 
+# Function to add a task to the todo list
+# It checks if the task is empty or already exists before adding it.
+# If the task is empty, it prompts the user to enter a valid task.
+# If the task already exists, it prompts the user to enter a different task.
+# After adding a task, it returns to the main menu.
 def addTask():
     task = input("Enter the task you want to add: ");
     if(len(task.strip()) == 0):
@@ -40,6 +46,11 @@ def addTask():
     print("Task added successfully!");
     mainMenu();
 
+# Function to view all tasks in the todo list
+# It checks if there are any tasks available.
+# If there are no tasks, it informs the user.
+# If there are tasks, it displays them in a numbered list.
+# After displaying the tasks, it returns to the main menu.
 def viewTasks(backToMainMenu=True):
     if len(tasks)==0:
         print("No tasks available.");
@@ -50,6 +61,8 @@ def viewTasks(backToMainMenu=True):
     if(backToMainMenu):
         mainMenu();
 
+# Function to delete a task from the todo list
+# It checks if there are any tasks available.
 def deleteTask():
     if len(tasks)==0:
         print("No tasks available to delete.");
