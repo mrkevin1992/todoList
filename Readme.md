@@ -1,0 +1,1 @@
+This is just a simple python CLI application for creating a todo list. You can add tasks, view tasks, and delete them too. It has error handling for invalid inputs as well as other edge cases.
